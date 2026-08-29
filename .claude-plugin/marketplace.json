@@ -1,5 +1,6 @@
 {
   "name": "usage-runway",
+  "description": "Usage-aware work planning for Claude: read your real plan limits before starting big work.",
   "owner": {
     "name": "Todd Hulin",
     "url": "https://toddhul.in"
