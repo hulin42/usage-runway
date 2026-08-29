@@ -1,0 +1,9 @@
+{
+  "name": "usage-runway",
+  "version": "0.1.0",
+  "description": "Usage-aware work planning: Claude reads your real plan usage from claude.ai before starting big work and tells you whether it fits — proceed, checkpoint, downshift, or defer.",
+  "author": {
+    "name": "Todd Hulin",
+    "url": "https://toddhul.in"
+  }
+}

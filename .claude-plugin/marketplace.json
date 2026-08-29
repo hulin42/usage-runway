@@ -1,0 +1,14 @@
+{
+  "name": "usage-runway",
+  "owner": {
+    "name": "Todd Hulin",
+    "url": "https://toddhul.in"
+  },
+  "plugins": [
+    {
+      "name": "usage-runway",
+      "source": "./",
+      "description": "Usage-aware work planning: Claude reads your real plan usage from claude.ai before starting big work and tells you whether it fits — proceed, checkpoint, downshift, or defer. Includes a gist-based snapshot relay for cloud and headless sessions."
+    }
+  ]
+}
